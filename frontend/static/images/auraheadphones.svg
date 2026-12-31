@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title description">
+  <title id="title">AuraSound Pro wireless headphones</title>
+  <desc id="description">Stylized wireless over-ear headphones on a dark violet background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17132b"/>
+      <stop offset="1" stop-color="#351c67"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9d5ff"/>
+      <stop offset="0.5" stop-color="#8d66ff"/>
+      <stop offset="1" stop-color="#5d35d9"/>
+    </linearGradient>
+    <radialGradient id="ear" cx="50%" cy="45%" r="58%">
+      <stop offset="0" stop-color="#9f82ff"/>
+      <stop offset="0.55" stop-color="#6540de"/>
+      <stop offset="1" stop-color="#28184f"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#08050f" flood-opacity=".72"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" fill="url(#background)"/>
+  <circle cx="138" cy="116" r="180" fill="#7c4cff" opacity=".12"/>
+  <circle cx="790" cy="610" r="230" fill="#bba9ff" opacity=".08"/>
+  <g filter="url(#shadow)">
+    <path d="M240 372V315C240 143 360 75 450 75s210 68 210 240v57"
+      fill="none" stroke="url(#band)" stroke-width="72" stroke-linecap="round"/>
+    <path d="M264 350V312c0-138 86-202 186-202s186 64 186 202v38"
+      fill="none" stroke="#1b142c" stroke-width="25" stroke-linecap="round"/>
+    <rect x="194" y="333" width="190" height="292" rx="92"
+      fill="url(#ear)" stroke="#d2c9ff" stroke-width="10"/>
+    <rect x="516" y="333" width="190" height="292" rx="92"
+      fill="url(#ear)" stroke="#d2c9ff" stroke-width="10"/>
+    <rect x="225" y="371" width="128" height="216" rx="64"
+      fill="#20163b" stroke="#7350d9" stroke-width="8"/>
+    <rect x="547" y="371" width="128" height="216" rx="64"
+      fill="#20163b" stroke="#7350d9" stroke-width="8"/>
+    <path d="M240 410c28-24 74-25 104-2" fill="none" stroke="#bdafff" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+    <path d="M556 408c28-24 74-25 104-2" fill="none" stroke="#bdafff" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+  </g>
+  <text x="450" y="665" fill="#ece8ff" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="4">AURASOUND PRO</text>
+</svg>

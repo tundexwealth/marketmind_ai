@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketMind AI — Your Marketing Campaign Is Ready</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <script src="/static/js/theme-init.js"></script>
+  <script src="/static/js/site.js" defer></script>
+  <script src="/static/js/scroll-reveal.js" defer></script>
+  <script src="/static/js/campaign-results.js?v=3" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="bg-obsidian-bg text-crisp-white font-body antialiased transition-colors duration-state-change">
+
+  <div class="min-h-[1024px] flex flex-col bg-obsidian-bg aiwave-hero-glow" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navigation (Identical Shell) -->
+    <header class="sticky top-0 z-30 bg-obsidian-bg/90 backdrop-blur-md border-b border-obsidian-border">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
+        <a href="/" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-8 h-8 sm:w-9 sm:h-9 rounded bg-electric-violet text-crisp-white inline-flex items-center justify-center relative shrink-0">
+            <span class="font-headline text-title-lg text-crisp-white" data-design-text-token="title-lg">M</span>
+            <span class="w-2 h-2 rounded-full bg-soft-lavender absolute -top-0.5 -right-0.5" aria-hidden="true"></span>
+          </span>
+          <span class="font-headline text-title-md sm:text-title-lg text-crisp-white tracking-tight" data-design-text-token="title-lg">MarketMind AI</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="/" class="font-label text-label-lg text-silver-slate hover:text-crisp-white transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="/#features" class="font-label text-label-lg text-silver-slate hover:text-crisp-white transition-colors duration-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="/#how-it-works" class="font-label text-label-lg text-silver-slate hover:text-crisp-white transition-colors duration-state-change" data-design-text-token="label-lg">How It Works</a>
+          <a href="/campaign-generator" class="font-label text-label-lg text-silver-slate hover:text-crisp-white transition-colors duration-state-change" data-design-text-token="label-lg">Generator</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md md:gap-gutter-sm shrink-0">
+          <button id="theme-toggle" type="button" aria-label="Toggle light or dark mode" class="hidden md:inline-flex w-10 h-10 rounded bg-obsidian-card border border-obsidian-border text-crisp-white hover:border-electric-violet items-center justify-center transition-colors duration-state-change shrink-0">
+            <span id="theme-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">light_mode</span>
+          </button>
+          <a href="/campaign-generator" aria-label="Start Creating" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-2 sm:px-5 py-2 sm:py-2.5 rounded bg-obsidian-card text-crisp-white border border-electric-violet hover:bg-electric-violet transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-label text-label-md min-[375px]:hidden">Create</span>
+            <span class="hidden min-[375px]:inline font-label text-label-md sm:text-label-lg" data-design-text-token="label-lg">Start Creating</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" class="md:hidden -translate-x-2 w-9 h-9 rounded bg-obsidian-card border border-obsidian-border text-crisp-white hover:border-electric-violet inline-flex items-center justify-center transition-colors duration-state-change shrink-0">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="absolute left-0 right-0 top-full z-40 md:hidden hidden border-t border-obsidian-border bg-obsidian-bg px-gutter-md py-gutter-md shadow-xl">
+        <nav aria-label="Mobile Primary" class="flex flex-col gap-gutter-xs">
+          <a href="/" class="mobile-nav-link px-3 py-2.5 rounded-md font-label text-label-lg text-silver-slate hover:bg-obsidian-card hover:text-crisp-white transition-colors" data-design-text-token="label-lg">Home</a>
+          <a href="/#features" class="mobile-nav-link px-3 py-2.5 rounded-md font-label text-label-lg text-silver-slate hover:bg-obsidian-card hover:text-crisp-white transition-colors" data-design-text-token="label-lg">Features</a>
+          <a href="/#how-it-works" class="mobile-nav-link px-3 py-2.5 rounded-md font-label text-label-lg text-silver-slate hover:bg-obsidian-card hover:text-crisp-white transition-colors" data-design-text-token="label-lg">How It Works</a>
+          <a href="/campaign-generator" class="mobile-nav-link px-3 py-2.5 rounded-md font-label text-label-lg text-silver-slate hover:bg-obsidian-card hover:text-crisp-white transition-colors" data-design-text-token="label-lg">Generator</a>
+        </nav>
+        <div class="mt-gutter-sm pt-gutter-sm border-t border-obsidian-border flex items-center justify-between px-3">
+          <span class="font-label text-label-md text-silver-slate" data-design-text-token="label-md">Appearance</span>
+          <button id="theme-toggle-mobile" type="button" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-obsidian-card border border-obsidian-border text-crisp-white hover:border-electric-violet transition-colors duration-state-change">
+            <span id="theme-toggle-icon-mobile" class="material-symbols-outlined text-title-md" aria-hidden="true">light_mode</span>
+            <span id="theme-toggle-label-mobile" class="font-label text-label-md" data-design-text-token="label-md">Light Mode</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-12 lg:py-16 flex flex-col gap-10">
+
+      <!-- Results Header & Action Bar -->
+      <section class="flex flex-col gap-gutter-lg pb-gutter-lg border-b border-obsidian-border">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm uppercase tracking-widest text-soft-lavender" data-design-text-token="label-sm">Campaign Complete</span>
+            <h1 class="font-headline text-display-md-mobile sm:text-display-md text-crisp-white text-balance" data-design-text-token="display-md">
+              Your Marketing Campaign Is Ready.
+            </h1>
+            <p class="font-body text-body-lg text-silver-slate text-pretty" data-design-text-token="body-lg">
+              Here&#39;s what MarketMind AI created for your product.
+            </p>
+          </div>
+
+          <!-- Top Actions: Regenerate, Edit, Start New -->
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button id="btn-regenerate" type="button" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded bg-electric-violet text-crisp-white hover:bg-electric-violet-hover transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Regenerate Campaign</span>
+            </button>
+            <a href="/campaign-generator" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded bg-obsidian-card text-crisp-white border border-obsidian-border hover:border-soft-lavender transition-colors duration-state-change">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Edit Product Information</span>
+            </a>
+            <a href="/campaign-generator" id="btn-start-new" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded bg-obsidian-well text-silver-slate hover:text-crisp-white border border-obsidian-border transition-colors duration-state-change">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Start New Campaign</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Submitted Product Summary Strip -->
+        <p id="results-status" role="status" aria-live="polite"
+          class="hidden font-body text-label-sm text-soft-lavender"></p>
+        <div class="rounded-lg bg-obsidian-card border border-obsidian-border px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <span id="res-product-name" class="font-headline text-title-lg text-crisp-white" data-design-text-token="title-lg">
+              AuraSound Pro Wireless Bluetooth Headphones
+            </span>
+            <span id="res-product-price" class="px-3 py-0.5 rounded-full bg-obsidian-well border border-obsidian-border font-mono text-mono-md tabular-nums text-crisp-white" data-design-text-token="mono-md">
+              ₦35,000
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span id="res-tone" class="px-3 py-1 rounded-full bg-violet-glow border border-obsidian-border font-label text-label-md text-soft-lavender" data-design-text-token="label-md">Persuasive Tone</span>
+            <span id="res-objective" class="px-3 py-1 rounded-full bg-obsidian-well border border-obsidian-border font-label text-label-md text-silver-slate" data-design-text-token="label-md">Sales Conversion</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 1: Product Description -->
+      <section class="rounded-lg bg-obsidian-card border border-obsidian-border p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md" aria-labelledby="sec-desc">
+        <header class="flex items-center justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm uppercase text-soft-lavender" data-design-text-token="label-sm">01 · Core Narrative</span>
+            <h2 id="sec-desc" class="font-headline text-headline-md text-crisp-white" data-design-text-token="headline-md">Product Description</h2>
+          </div>
+          <button type="button" data-copy-target="res-description" class="copy-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-obsidian-well text-crisp-white border border-obsidian-border hover:border-electric-violet transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+            <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy</span>
+          </button>
+        </header>
+        <p id="res-description" class="font-body text-body-lg text-silver-slate leading-relaxed max-w-3xl text-pretty" data-design-text-token="body-lg">
+          Block out the noise and lock into what matters with the AuraSound Pro Wireless Bluetooth Headphones. Built for remote professionals, daily commuters, and music lovers, they pair up to 38dB of Active Noise Cancellation with ultra-soft memory foam cushions for all-day comfort. Enjoy 40 hours of uninterrupted playback, seamless Bluetooth 5.3 dual-device switching, and rapid USB-C charging—studio-grade clarity engineered for everyday life at ₦35,000.
+        </p>
+      </section>
+
+      <!-- SECTION 2: Advertising Headlines (3 individual horizontal cards) -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="sec-headlines">
+        <div>
+          <span class="font-mono text-label-sm uppercase text-soft-lavender" data-design-text-token="label-sm">02 · Campaign Hooks</span>
+          <h2 id="sec-headlines" class="font-headline text-headline-md text-crisp-white" data-design-text-token="headline-md">Advertising Headlines</h2>
+        </div>
+
+        <div id="res-headlines-list" class="flex flex-col gap-gutter-sm">
+          <!-- Headline 1 -->
+          <article class="rounded-lg bg-obsidian-card border border-obsidian-border px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-mono-md text-soft-lavender shrink-0" data-design-text-token="mono-md">01</span>
+              <h3 id="res-headline-1" class="font-headline text-title-lg text-crisp-white text-pretty" data-design-text-token="title-lg">
+                Silence the Commute. 40 Hours of Studio Sound for ₦35,000.
+              </h3>
+            </div>
+            <button type="button" data-copy-target="res-headline-1" class="copy-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-obsidian-well text-crisp-white border border-obsidian-border hover:border-electric-violet transition-colors duration-state-change shrink-0 self-start sm:self-auto">
+              <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+              <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy</span>
+            </button>
+          </article>
+
+          <!-- Headline 2 -->
+          <article class="rounded-lg bg-obsidian-card border border-obsidian-border px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-mono-md text-soft-lavender shrink-0" data-design-text-token="mono-md">02</span>
+              <h3 id="res-headline-2" class="font-headline text-title-lg text-crisp-white text-pretty" data-design-text-token="title-lg">
+                Focus Anywhere with 38dB Active Noise Cancellation — Now ₦35,000.
+              </h3>
+            </div>
+            <button type="button" data-copy-target="res-headline-2" class="copy-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-obsidian-well text-crisp-white border border-obsidian-border hover:border-electric-violet transition-colors duration-state-change shrink-0 self-start sm:self-auto">
+              <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+              <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy</span>
+            </button>
+          </article>
+
+          <!-- Headline 3 -->
+          <article class="rounded-lg bg-obsidian-card border border-obsidian-border px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-mono-md text-soft-lavender shrink-0" data-design-text-token="mono-md">03</span>
+              <h3 id="res-headline-3" class="font-headline text-title-lg text-crisp-white text-pretty" data-design-text-token="title-lg">
+                Two Devices. Zero Wires. All-Day Comfort Built for Work &amp; Play.
+              </h3>
+            </div>
+            <button type="button" data-copy-target="res-headline-3" class="copy-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-obsidian-well text-crisp-white border border-obsidian-border hover:border-electric-violet transition-colors duration-state-change shrink-0 self-start sm:self-auto">
+              <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+              <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Social Media Advertisement -->
+      <section class="rounded-lg bg-obsidian-card border border-obsidian-border p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg" aria-labelledby="sec-social">
+        <header class="flex items-center justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm uppercase text-soft-lavender" data-design-text-token="label-sm">03 · Social Ad</span>
+            <h2 id="sec-social" class="font-headline text-headline-md text-crisp-white" data-design-text-token="headline-md">Social Media Advertisement</h2>
+          </div>
+          <button type="button" data-copy-target="res-social" class="copy-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-obsidian-well text-crisp-white border border-obsidian-border hover:border-electric-violet transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+            <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy</span>
+          </button>
+        </header>
+
+        <div class="rounded-lg bg-obsidian-well border border-obsidian-border overflow-hidden grid grid-cols-1 md:grid-cols-12">
+          <div class="md:col-span-5 bg-obsidian-bg">
+            <img src="/frontend/static/images/auraheadphones.svg" alt="AuraSound Pro Wireless Bluetooth Headphones product preview" class="w-full h-56 md:h-full object-cover">
+          </div>
+          <div class="md:col-span-7 p-gutter-lg flex flex-col gap-gutter-md justify-between">
+            <div class="flex items-center justify-between pb-gutter-xs border-b border-obsidian-border">
+              <span class="font-label text-label-md text-crisp-white" data-design-text-token="label-md">@AuraSoundPro · Sponsored</span>
+              <span class="font-mono text-label-sm text-soft-lavender" data-design-text-token="label-sm">Feed Ready</span>
+            </div>
+            <p id="res-social" class="font-body text-body-md text-silver-slate whitespace-pre-line leading-relaxed" data-design-text-token="body-md">Tired of noisy calls and tangled cables? Meet the AuraSound Pro Wireless Bluetooth Headphones.
+
+• Up to 38dB Active Noise Cancellation for deep focus
+• 40-hour battery life + rapid USB-C charging
+• Seamless Bluetooth 5.3 dual-device switching
+• Ultra-soft memory foam ear cushions
+
+Upgrade your daily sound for ₦35,000 today—nationwide delivery available.
+
+#WirelessHeadphones #AuraSoundPro #TechNigeria #RemoteWorkGear</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Call to Action (Visually Distinctive Electric Violet Highlight) -->
+      <section class="rounded-lg bg-electric-violet text-crisp-white p-gutter-lg sm:p-gutter-xl flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg" aria-labelledby="sec-cta">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-mono text-label-sm uppercase text-crisp-white/90" data-design-text-token="label-sm">04 · Call to Action</span>
+          <h2 id="sec-cta" class="sr-only">Call to Action</h2>
+          <p id="res-cta" class="font-headline text-headline-md text-crisp-white text-pretty" data-design-text-token="headline-md">
+            Order Your AuraSound Pro Today — ₦35,000 with Nationwide Delivery &amp; 1-Year Warranty.
+          </p>
+        </div>
+        <button type="button" data-copy-target="res-cta" class="copy-btn inline-flex items-center gap-gutter-xs px-5 py-3 rounded bg-crisp-white text-obsidian-bg hover:bg-silver-slate transition-colors duration-state-change shrink-0 self-start sm:self-auto">
+          <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+          <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy</span>
+        </button>
+      </section>
+
+      <!-- SECTION 5: Suggested Keywords -->
+      <section class="rounded-lg bg-obsidian-card border border-obsidian-border p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md" aria-labelledby="sec-keywords">
+        <header class="flex items-center justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm uppercase text-soft-lavender" data-design-text-token="label-sm">05 · Search &amp; Ad Targeting</span>
+            <h2 id="sec-keywords" class="font-headline text-headline-md text-crisp-white" data-design-text-token="headline-md">Suggested Keywords</h2>
+          </div>
+          <button type="button" data-copy-target="res-keywords" class="copy-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-obsidian-well text-crisp-white border border-obsidian-border hover:border-electric-violet transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md copy-icon" aria-hidden="true">content_copy</span>
+            <span class="font-label text-label-md copy-label" data-design-text-token="label-md">Copy All</span>
+          </button>
+        </header>
+        <div id="res-keywords" class="flex flex-wrap gap-gutter-sm">
+          <span class="px-3.5 py-1.5 rounded-full bg-violet-glow border border-obsidian-border font-mono text-label-md text-soft-lavender" data-design-text-token="label-md">wireless bluetooth headphones</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-obsidian-well border border-obsidian-border font-mono text-label-md text-crisp-white" data-design-text-token="label-md">noise cancelling headphones</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-obsidian-well border border-obsidian-border font-mono text-label-md text-silver-slate" data-design-text-token="label-md">headphones under 40000 naira</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-violet-glow border border-obsidian-border font-mono text-label-md text-soft-lavender" data-design-text-token="label-md">40hr battery headphones</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-obsidian-well border border-obsidian-border font-mono text-label-md text-crisp-white" data-design-text-token="label-md">work from home audio</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-obsidian-well border border-obsidian-border font-mono text-label-md text-silver-slate" data-design-text-token="label-md">bluetooth 5.3 headset</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Identical Shell) -->
+    <footer class="bg-obsidian-bg border-t border-obsidian-border py-12 mt-12">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-7 h-7 rounded bg-electric-violet text-crisp-white inline-flex items-center justify-center font-headline text-label-lg" data-design-text-token="label-lg">M</span>
+            <span class="font-headline text-title-lg text-crisp-white" data-design-text-token="title-lg">MarketMind AI</span>
+          </div>
+          <p class="font-body text-body-md text-silver-slate" data-design-text-token="body-md">
+            AI-powered product marketing content for entrepreneurs, startups, and modern brands.
+          </p>
+        </div>
+
+        <nav aria-label="Footer" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="/" class="font-label text-label-md text-crisp-white hover:text-soft-lavender transition-colors" data-design-text-token="label-md">Home</a>
+          <a href="/#features" class="font-label text-label-md text-crisp-white hover:text-soft-lavender transition-colors" data-design-text-token="label-md">Features</a>
+          <a href="/#how-it-works" class="font-label text-label-md text-crisp-white hover:text-soft-lavender transition-colors" data-design-text-token="label-md">How It Works</a>
+          <a href="/campaign-generator" class="font-label text-label-md text-crisp-white hover:text-soft-lavender transition-colors" data-design-text-token="label-md">Generator</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

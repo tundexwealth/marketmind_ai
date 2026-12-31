@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.aiwave-hero-glow {
+  background-image: radial-gradient(ellipse 65% 45% at 50% 0%, rgba(112, 71, 235, 0.22), transparent 70%);
+}
+
+.campaign-generator-page .aiwave-hero-glow {
+  background-image: radial-gradient(ellipse 65% 35% at 50% 0%, rgba(112, 71, 235, 0.18), transparent 70%);
+}
+
+.aiwave-card-glow {
+  box-shadow: 0 0 0 1px rgba(167, 139, 250, 0.14), 0 24px 64px -16px rgba(112, 71, 235, 0.24);
+}
+
+html:not(.dark) body,
+html:not(.dark) .bg-obsidian-bg {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .bg-obsidian-bg\/90 {
+  background-color: rgba(248, 250, 252, 0.92) !important;
+}
+
+html:not(.dark) .bg-obsidian-card,
+html:not(.dark) .bg-obsidian-card\/40 {
+  background-color: #FFFFFF !important;
+}
+
+html:not(.dark) .bg-obsidian-well {
+  background-color: #F1F5F9 !important;
+}
+
+html:not(.dark) .bg-violet-glow {
+  background-color: #EDE9FE !important;
+}
+
+html:not(.dark) .border-obsidian-border {
+  border-color: #CBD5E1 !important;
+}
+
+html:not(.dark) .text-crisp-white {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .text-silver-slate {
+  color: #475569 !important;
+}
+
+html:not(.dark) .text-muted-slate {
+  color: #64748B !important;
+}
+
+html:not(.dark) .text-soft-lavender {
+  color: #5E35D8 !important;
+}
+
+html:not(.dark) .bg-electric-violet,
+html:not(.dark) .bg-electric-violet .text-crisp-white,
+html:not(.dark) .bg-electric-violet.text-crisp-white {
+  color: #FFFFFF !important;
+}
+
+html:not(.dark) .bg-electric-violet .text-crisp-white\/90 {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+html:not(.dark) .bg-electric-violet .bg-crisp-white {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+}
+
+html:not(.dark) .aiwave-hero-glow {
+  background-image: radial-gradient(ellipse 65% 45% at 50% 0%, rgba(112, 71, 235, 0.10), transparent 70%);
+}
+
+html:not(.dark).campaign-generator-page .aiwave-hero-glow {
+  background-image: radial-gradient(ellipse 65% 35% at 50% 0%, rgba(112, 71, 235, 0.10), transparent 70%);
+}
+
+html:not(.dark) .aiwave-card-glow {
+  box-shadow: 0 0 0 1px rgba(203, 213, 225, 0.9), 0 24px 48px -16px rgba(15, 23, 42, 0.08);
+}
+
+html.reveal-ready .reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 900ms cubic-bezier(0.2, 0, 0, 1),
+    transform 900ms cubic-bezier(0.2, 0, 0, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.reveal-ready .reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.reveal-ready .reveal-item,
+  html.reveal-ready .reveal-item.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}
